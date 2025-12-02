@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Olympic Games</title>
+<style>
+  ..game-card img { height: 180px; object-fit: cover; }
+header {
+background: linear-gradient(90deg, rgba(2,6,23,0.65), rgba(6,50,120,0.55)), url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1500&q=60') center/cover no-repeat;
+color: white;
+padding: 5rem 1rem;
+text-align:center;
+}
+</style>
+</head>
+<body>
+<!--NAVBAR-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Olympic</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="athletes.html">Athletes</a></li>
+        <li class="nav-item"><a class="nav-link disabled" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="games.html">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--HEADER-->
+<header>
+  <h1>Olympic Games Overview</h1>
+  <p>Discover the history and highlights of the Olympic Games.</p>
+</header>
+<!--GAMES SECTION-->
+<section class="container my-5">
+  <h2 class="text-center fw-bold mb-4">Major Olympic Games</h2>
+  <div class="row g-4">
+
+    <!-- Game 1 -->
+    <div class="col-md-4">
+      <div class="card game-card">
+        <img src="https://i.pinimg.com/1200x/ae/1f/5c/ae1f5c3f3f4f4e6d9f8e8e8e8e8e8e8e.jpg" class="card-img-top" alt="Tokyo 2020">
+        <div class="card-body text-center">
+          <h5 class="card-title">Tokyo 2020</h5>
+          <img src="https://i.pinimg.com/1200x/eb/b8/7d/ebb87d67c44a7c7eff382ff1ef53abc0.jpg" class="card-img-top" alt="Tokyo 2020">  
+          <p>The 2020 Summer Olympics held in Tokyo, Japan, showcased incredible athleticism and resilience amid global challenges.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Game 2 -->
+    <div class="col-md-4">
+      <div class="card game-card">
+        <img src="https://i.pinimg.com/1200x/3b/2c/4d/3b2c4d5e6f7f8e9e0a1a2a3a4a5a6a7a.jpg" class="card-img-top" alt="Rio 2016">
+        <div class="card-body text-center">
+          <h5 class="card-title">Rio 2016</h5>
+          <img src="https://i.pinimg.com/1200x/d5/b7/b1/d5b7b1294c4cb01ab54596eba8ce7b11.jpg" class="card-img-top" alt="Rio 2016">  
+          <p>The 2016 Summer Olympics in Rio de Janeiro, Brazil, were marked by vibrant culture and unforgettable sporting moments.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Game 3 -->
+    <div class="col-md-4">
+      <div class="card game-card">
+        <img src="https://i.pinimg.com/1200x/5e/6f/7a/5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b.jpg" class="card-img-top" alt="London 2012">
+        <div class="card-body text-center">
+          <h5 class="card-title">London 2012</h5>
+          <img src="https://i.pinimg.com/736x/46/2a/be/462abe2be85845dc7a02da0e6aab9b6a.jpg" class="card-img-top" alt="London 2012">   
+          <p>The 2012 Summer Olympics in London, UK, celebrated global unity and featured remarkable athletic performances.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/main.js"></script>
+<!--Fotter-->
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">&copy; 2025 Olympic. All rights reserved.</p>
+</footer>
+</body>
+</html>
